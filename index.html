@@ -1,162 +1,420 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Erick Digital Web Service — learning, building and creating modern digital experiences.">
-  <title>Erick Digital Web Service | Portfolio</title>
+  <meta name="description" content="Erick Digital Web Service offers graphic design, branding, document editing and digital services in Kenya.">
+  <title>Erick Digital Web Service | Creative Digital Solutions</title>
   <link rel="icon" type="image/svg+xml" href="logo.svg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home"><img class="brand-logo" src="logo.svg" alt="Erick Digital Web Service logo"><span>Erick Digital<small>Web Service</small></span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links" id="navLinks">
-        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
-        <a href="#projects">Portfolio</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#cv">My CV</a><a href="#contact" class="nav-cta">Contact</a>
-      </div>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero container" id="home">
-      <div class="hero-copy">
-        <span class="eyebrow"><span class="dot"></span> Welcome to my digital space</span>
-        <p class="overline">BUILD · LEARN · CREATE</p>
-        <h1>Erick Digital<br><span>Web Service</span></h1>
-        <p class="hero-text">I’m Erick, an aspiring web developer and technology enthusiast. I’m learning to build useful, modern websites and sharing my journey along the way.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button secondary" href="#contact">Contact me</a>
-        </div>
-        <p class="small-note">Web services · Typing · Document editing · Growing my skills one project at a time.</p>
+<header class="site-header">
+  <nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="#home">
+      <img class="brand-logo" src="logo.svg" alt="Erick Digital logo">
+      <span>Erick Digital<small>Web Service</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#projects">Portfolio</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero container" id="home">
+    <div class="hero-copy">
+      <span class="eyebrow">
+        <span class="dot"></span>
+        Creative Digital Solutions
+      </span>
+
+      <p class="overline">DESIGN · CREATE · GROW</p>
+
+      <h1>Erick Digital<br><span>Web Service</span></h1>
+
+      <p class="hero-text">
+        Bringing your ideas to life through creative graphic design,
+        professional branding and digital solutions.
+        Let's make your business stand out.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">View My Work ↗</a>
+        <a class="button secondary" href="#contact">Hire Me</a>
       </div>
-      <div class="hero-art" aria-label="Decorative web development illustration">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="code-window">
-          <div class="window-top"><i></i><i></i><i></i><span>my-first-website.html</span></div>
-          <div class="code-lines">
-            <p><b>&lt;html&gt;</b></p><p class="indent"><em>&lt;h1&gt;</em></p>
-            <p class="indent2">Hello, world!</p><p class="indent"><em>&lt;/h1&gt;</em></p>
-            <p><b>&lt;/html&gt;</b></p>
-            <div class="cursor"></div>
+
+      <p class="small-note">
+        Graphic Design · Branding · Typing · Document Editing · Web Design
+      </p>
+    </div>
+
+    <div class="hero-art">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+
+      <div class="code-window">
+        <div class="window-top">
+          <i></i><i></i><i></i>
+          <span>ERICK DIGITAL</span>
+        </div>
+        <div class="code-lines">
+          <p><b>CREATIVE IDEAS</b></p>
+          <p class="indent"><em>DESIGN</em></p>
+          <p class="indent2">Your vision, our creativity.</p>
+          <p class="indent"><em>BRANDING</em></p>
+          <p><b>GROW YOUR BUSINESS</b></p>
+          <div class="cursor"></div>
+        </div>
+      </div>
+
+      <div class="floating-tag tag-top">✦ Creative Design</div>
+      <div class="floating-tag tag-bottom">Digital Solutions</div>
+    </div>
+  </section>
+
+  <!-- SERVICES STRIP -->
+  <section class="service-strip container">
+    <article>
+      <span class="service-icon blue">✦</span>
+      <div>
+        <h3>Graphic Design</h3>
+        <p>Creative posters and adverts</p>
+      </div>
+    </article>
+
+    <article>
+      <span class="service-icon purple">✳</span>
+      <div>
+        <h3>Branding</h3>
+        <p>Logos and business identity</p>
+      </div>
+    </article>
+
+    <article>
+      <span class="service-icon green">▣</span>
+      <div>
+        <h3>Digital Services</h3>
+        <p>Typing and document editing</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section container about" id="about">
+    <div class="section-kicker">GET TO KNOW US</div>
+
+    <div class="section-heading">
+      <h2>About <span>Erick Digital</span></h2>
+      <p>Creative thinking meets digital solutions.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="profile-card">
+        <img class="profile-logo" src="logo.svg" alt="Erick Digital logo">
+        <h3>Erick Digital</h3>
+        <p>Web Service</p>
+        <div class="profile-line"></div>
+        <span class="availability">
+          <i></i> Open for enquiries
+        </span>
+      </div>
+
+      <div class="about-copy">
+        <h3>Turning ideas into creative designs.</h3>
+
+        <p>
+          Welcome to Erick Digital Web Service, a growing digital
+          creative business focused on graphic design, branding,
+          document editing and website solutions.
+        </p>
+
+        <p>
+          Our goal is to help individuals and small businesses
+          communicate their ideas through attractive designs
+          and useful digital services.
+        </p>
+
+        <a class="text-link" href="#contact">Work with us →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-kicker">WHAT WE OFFER</div>
+
+      <div class="section-heading">
+        <h2>Our <span>Services</span></h2>
+        <p>Creative and practical digital services for individuals and businesses.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="info-card">
+          <span class="card-icon">✦</span>
+          <h3>Graphic Design</h3>
+          <p>Posters, flyers, advertisements and social media graphics.</p>
+          <span class="card-label">DESIGN</span>
+        </article>
+
+        <article class="info-card">
+          <span class="card-icon purple">✧</span>
+          <h3>Logo & Branding</h3>
+          <p>Creative logo concepts and visual identity for businesses.</p>
+          <span class="card-label">BRANDING</span>
+        </article>
+
+        <article class="info-card">
+          <span class="card-icon green">▤</span>
+          <h3>Typing & Document Editing</h3>
+          <p>Document typing, formatting and presentation improvement.</p>
+          <span class="card-label">DOCUMENTS</span>
+        </article>
+
+        <article class="info-card">
+          <span class="card-icon">〈/〉</span>
+          <h3>Website Design</h3>
+          <p>Simple websites and online portfolios for small businesses.</p>
+          <span class="card-label">WEB SERVICES</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section class="section container" id="projects">
+    <div class="section-kicker">OUR CREATIVE WORK</div>
+
+    <div class="section-heading">
+      <h2>My <span>Portfolio</span></h2>
+      <p>Explore selected design concepts and digital projects.</p>
+    </div>
+
+    <div class="gallery-grid">
+      <article class="gallery-card">
+        <div class="gallery-art gallery-business">
+          <span class="gallery-number">01 / POSTER</span>
+          <div class="business-preview">
+            <small>CREATIVE ADVERTISING</small>
+            <b>Make your<br>business visible.</b>
+            <span>Creative Design</span>
           </div>
         </div>
-        <div class="floating-tag tag-top">✦ Creative ideas</div>
-        <div class="floating-tag tag-bottom"> &lt;/&gt; Web development</div>
-      </div>
-    </section>
-
-    <section class="service-strip container" aria-label="Areas of interest">
-      <article><span class="service-icon blue">⌘</span><div><h3>Web Development</h3><p>Learning HTML, CSS & JavaScript</p></div></article>
-      <article><span class="service-icon purple">✳</span><div><h3>Web Design</h3><p>Clean and user-friendly layouts</p></div></article>
-      <article><span class="service-icon green">▣</span><div><h3>Tech Learning</h3><p>Exploring useful digital skills</p></div></article>
-    </section>
-
-    <section class="section container about" id="about">
-      <div class="section-kicker">GET TO KNOW ME</div>
-      <div class="section-heading"><h2>About <span>Me</span></h2><p>A little about the person behind the projects.</p></div>
-      <div class="about-grid">
-        <div class="profile-card"><img class="profile-logo" src="logo.svg" alt="Erick Digital Web Service crown and E logo"><h3>Erick Digital</h3><p>Web Service</p><div class="profile-line"></div><span class="availability"><i></i> Learning and building</span></div>
-        <div class="about-copy">
-          <h3>Turning curiosity into digital skills.</h3>
-          <p>Welcome to Erick Digital Web Service. I’m interested in technology, web development and creating digital experiences that are helpful and easy to use.</p>
-          <p>This portfolio is where I’ll share what I’m learning, the projects I build and the skills I develop. I believe in steady improvement, creativity and solving problems through technology.</p>
-          <a class="text-link" href="#contact">Let’s connect <span>→</span></a>
+        <div class="gallery-info">
+          <span class="project-type">DESIGN SAMPLE</span>
+          <h3>Business Advertisement</h3>
+          <p>A promotional design concept for a small business.</p>
+          <span class="tech">Graphic Design · Canva</span>
         </div>
-      </div>
-    </section>
+      </article>
 
-    <section class="section services-section" id="services">
-      <div class="container">
-        <div class="section-kicker">WHAT I’M WORKING TOWARDS</div>
-        <div class="section-heading"><h2>My <span>Services</span></h2><p>Areas I’m learning and developing. Availability depends on my current skills.</p></div>
-        <div class="card-grid">
-          <article class="info-card"><span class="card-icon">〈/〉</span><h3>Website Development</h3><p>Building responsive websites with HTML, CSS and JavaScript as my skills grow.</p><span class="card-label">IN TRAINING</span></article>
-          <article class="info-card"><span class="card-icon purple">✧</span><h3>Website Design</h3><p>Practising layouts, colours and accessible designs that work on different screens.</p><span class="card-label">IN TRAINING</span></article>
-          <article class="info-card"><span class="card-icon green">▤</span><h3>Typing &amp; Document Editing</h3><p>Typing documents, formatting pages, proofreading text and helping improve document presentation.</p><span class="card-label">SERVICE OFFERING</span></article>
-          <article class="info-card"><span class="card-icon">▣</span><h3>Digital Support</h3><p>Learning practical digital tools and ways to help people use technology.</p><span class="card-label">LEARNING</span></article>
+      <article class="gallery-card">
+        <div class="gallery-art gallery-web">
+          <span class="gallery-number">02 / BRANDING</span>
+          <div class="mini-browser">
+            <i></i><i></i><i></i>
+            <b>YOUR BRAND</b>
+            <strong>Stand out from the crowd.</strong>
+            <small>Logo · Identity · Creativity</small>
+          </div>
         </div>
-      </div>
-    </section>
+        <div class="gallery-info">
+          <span class="project-type">DESIGN SAMPLE</span>
+          <h3>Brand Identity</h3>
+          <p>A concept for a modern business identity.</p>
+          <span class="tech">Branding · Canva</span>
+        </div>
+      </article>
 
-    <section class="section container" id="projects">
-      <div class="section-kicker">SELECTED WORK & PRACTICE</div>
-      <div class="section-heading"><h2>Portfolio <span>Gallery</span></h2><p>A selection of practice concepts and projects. New completed work will be added as I build experience.</p></div>
-      <div class="gallery-grid">
-        <article class="gallery-card">
-          <div class="gallery-art gallery-web"><span class="gallery-number">01 / WEB</span><div class="mini-browser"><i></i><i></i><i></i><b>ERICK DIGITAL</b><strong>Build your online presence.</strong><small>Modern • Responsive • Clear</small></div></div>
-          <div class="gallery-info"><span class="project-type">LIVE PORTFOLIO</span><h3>Personal Portfolio Website</h3><p>A responsive portfolio introducing my services, skills and learning journey.</p><span class="tech">HTML · CSS · JavaScript</span></div>
+      <article class="gallery-card">
+        <div class="gallery-art gallery-doc">
+          <span class="gallery-number">03 / DOCUMENTS</span>
+          <div class="paper-preview">
+            <b>DOCUMENT</b>
+            <i></i><i></i><i></i><i></i>
+            <em>Clear formatting</em>
+          </div>
+        </div>
+        <div class="gallery-info">
+          <span class="project-type">SAMPLE CONCEPT</span>
+          <h3>Document Formatting</h3>
+          <p>A neat and professional document layout.</p>
+          <span class="tech">Typing · Formatting</span>
+        </div>
+      </article>
+
+      <article class="gallery-card">
+        <div class="gallery-art gallery-data">
+          <span class="gallery-number">04 / WEB</span>
+          <div class="sheet-preview">
+            <b>ERICK DIGITAL</b>
+            <div>DESIGN &nbsp; CREATIVE</div>
+            <div>Web Services</div>
+            <div>Digital Solutions</div>
+          </div>
+        </div>
+        <div class="gallery-info">
+          <span class="project-type">LIVE PROJECT</span>
+          <h3>Business Website</h3>
+          <p>The official Erick Digital Web Service website.</p>
+          <span class="tech">HTML · CSS · JavaScript</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section pricing-section" id="pricing">
+    <div class="container">
+      <div class="section-kicker">AFFORDABLE DIGITAL SOLUTIONS</div>
+
+      <div class="section-heading">
+        <h2>Services & <span>Pricing</span></h2>
+        <p>Introductory prices for selected services. Final quotes depend on project requirements.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="price-card">
+          <span class="price-tag">GRAPHIC DESIGN</span>
+          <h3>Posters & Flyers</h3>
+          <p class="price-description">Creative promotional designs.</p>
+          <h2>KSh 300+</h2>
+          <ul>
+            <li>Social media posters</li>
+            <li>Business advertisements</li>
+            <li>Event flyers</li>
+          </ul>
+          <a class="button secondary quote-link"
+             href="#contact" data-service="Graphic design">
+             Request a quote
+          </a>
         </article>
-        <article class="gallery-card">
-          <div class="gallery-art gallery-doc"><span class="gallery-number">02 / DOCUMENTS</span><div class="paper-preview"><b>DOCUMENT</b><i></i><i></i><i></i><i></i><em>Clear formatting</em></div></div>
-          <div class="gallery-info"><span class="project-type">SAMPLE CONCEPT</span><h3>Document Formatting</h3><p>A sample layout demonstrating neat headings, spacing and readable document structure.</p><span class="tech">Word Processing · Formatting</span></div>
+
+        <article class="price-card featured-price">
+          <span class="price-tag">BRANDING</span>
+          <h3>Logo Design</h3>
+          <p class="price-description">Creative identity concepts.</p>
+          <h2>KSh 800+</h2>
+          <ul>
+            <li>Logo concept</li>
+            <li>Business identity</li>
+            <li>Digital design files</li>
+          </ul>
+          <a class="button primary quote-link"
+             href="#contact" data-service="Logo and branding">
+             Request a quote
+          </a>
         </article>
-        <article class="gallery-card">
-          <div class="gallery-art gallery-data"><span class="gallery-number">03 / DATA</span><div class="sheet-preview"><b>DATA SHEET</b><div>NAME　　STATUS</div><div>Sample A　Complete</div><div>Sample B　Review</div><div>Sample C　Pending</div></div></div>
-          <div class="gallery-info"><span class="project-type">SAMPLE CONCEPT</span><h3>Data Entry Spreadsheet</h3><p>A fictional sample showing organised columns and consistent data entry.</p><span class="tech">Spreadsheets · Data Organisation</span></div>
+
+        <article class="price-card">
+          <span class="price-tag">DOCUMENTS</span>
+          <h3>Typing & Editing</h3>
+          <p class="price-description">Neat digital documents.</p>
+          <h2>KSh 300+</h2>
+          <ul>
+            <li>Document typing</li>
+            <li>Formatting</li>
+            <li>Presentation improvement</li>
+          </ul>
+          <a class="button secondary quote-link"
+             href="#contact" data-service="Typing and document editing">
+             Request a quote
+          </a>
         </article>
-        <article class="gallery-card">
-          <div class="gallery-art gallery-business"><span class="gallery-number">04 / DESIGN</span><div class="business-preview"><small>LOCAL BUSINESS</small><b>Make your<br>business visible.</b><span>Explore services →</span></div></div>
-          <div class="gallery-info"><span class="project-type">UPCOMING CONCEPT</span><h3>Small Business Landing Page</h3><p>A proposed website concept for presenting a small business online.</p><span class="tech">Web Design · HTML · CSS</span></div>
-        </article>
       </div>
-    </section>
 
-    <section class="section pricing-section" id="pricing">
-      <div class="container">
-        <div class="section-kicker">CLEAR & FLEXIBLE</div>
-        <div class="section-heading"><h2>Services & <span>Pricing</span></h2><p>Every request is different. Tell me what you need and I’ll confirm the scope, delivery time and price before work begins.</p></div>
-        <div class="pricing-grid">
-          <article class="price-card"><span class="price-tag">DOCUMENTS</span><h3>Typing & Formatting</h3><p class="price-description">For neat, well-presented digital documents.</p><ul><li>Typing from supplied notes</li><li>Basic page formatting</li><li>Headings and layout tidy-up</li></ul><a class="button secondary quote-link" href="#contact" data-service="Typing and document formatting">Request a quote</a></article>
-          <article class="price-card featured-price"><span class="price-tag">DIGITAL SUPPORT</span><h3>Editing & Data Entry</h3><p class="price-description">For organising and polishing information.</p><ul><li>Basic proofreading</li><li>Spreadsheet data entry</li><li>Document presentation checks</li></ul><a class="button primary quote-link" href="#contact" data-service="Editing and data entry">Request a quote</a></article>
-          <article class="price-card"><span class="price-tag">WEBSITES</span><h3>Starter Website</h3><p class="price-description">For individuals and small businesses.</p><ul><li>Simple multi-section page</li><li>Mobile-friendly layout</li><li>Contact call-to-action</li></ul><a class="button secondary quote-link" href="#contact" data-service="Starter website">Request a quote</a></article>
-        </div>
-        <p class="pricing-note">No fixed prices are published yet. A quote will be discussed and agreed before any work starts. Services are offered only within my current skills and availability.</p>
+      <p class="pricing-note">
+        Prices are introductory estimates. Confirm the final price,
+        delivery time and revisions before accepting a project.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="container contact-box">
+      <div>
+        <div class="section-kicker">LET'S WORK TOGETHER</div>
+        <h2>Have a project<br><span>in mind?</span></h2>
+
+        <p>
+          Need a poster, logo, business advertisement or digital service?
+          Send an enquiry and let's discuss your project.
+        </p>
+
+        <p class="contact-email">
+          Email:
+          <a href="mailto:erickmburu145@gmail.com">
+            erickmburu145@gmail.com
+          </a>
+        </p>
+
+        <button class="button whatsapp-button"
+          id="whatsappButton" type="button">
+          ✆ Enquire on WhatsApp
+        </button>
+
+        <p class="form-note" id="whatsappNote">
+          WhatsApp contact will be activated after adding your business number.
+        </p>
       </div>
-    </section>
 
-    <section class="section skills-section" id="skills">
-      <div class="container skills-grid">
-        <div><div class="section-kicker">SKILLS IN PROGRESS</div><div class="section-heading"><h2>Learning & <span>Growing</span></h2><p>I’m building these skills through practice and projects. This list is not a claim of professional expertise.</p></div></div>
-        <div class="skill-list">
-          <div class="skill"><div><b>HTML</b><span>Learning</span></div><div class="track"><i style="width:35%"></i></div></div>
-          <div class="skill"><div><b>CSS</b><span>Learning</span></div><div class="track"><i style="width:25%"></i></div></div>
-          <div class="skill"><div><b>JavaScript</b><span>Beginner</span></div><div class="track"><i style="width:10%"></i></div></div>
-          <div class="skill"><div><b>Cybersecurity</b><span>Exploring</span></div><div class="track"><i style="width:8%"></i></div></div>
-        </div>
-      </div>
-    </section>
+      <form id="contactForm">
+        <label for="senderName">Your name</label>
+        <input id="senderName" name="name" required
+          placeholder="Enter your name">
 
+        <label for="senderEmail">Your email</label>
+        <input id="senderEmail" name="email" type="email"
+          required placeholder="you@example.com">
 
-    <section class="section container cv-section" id="cv">
-      <div class="section-kicker">MY EXPERIENCE & SKILLS</div>
-      <div class="cv-download-card">
-        <div class="cv-symbol">CV</div>
-        <div class="cv-copy">
-          <h2>My <span>Curriculum Vitae</span></h2>
-          <p>View my background in online work, data entry, typing and communication. Download the public version of my CV below.</p>
-          <a class="button primary" href="Erick_Mburu_CV_Public.pdf" download>Download My CV <span>↓</span></a>
-        </div>
-      </div>
-    </section>
+        <label for="message">Your project details</label>
+        <textarea id="message" name="message" rows="4"
+          required placeholder="Describe the design you need..."></textarea>
 
-    <section class="contact-section" id="contact">
-      <div class="container contact-box">
-        <div><div class="section-kicker">LET’S TALK</div><h2>Have a project<br><span>in mind?</span></h2><p>Send a message about typing, document editing, data entry or a website idea. I’ll review the request and confirm whether it fits my current services.</p><p class="contact-email">Email: <a href="mailto:erickmburu145@gmail.com">erickmburu145@gmail.com</a></p><button class="button whatsapp-button" id="whatsappButton" type="button">✆ Enquire on WhatsApp</button><p class="form-note" id="whatsappNote">WhatsApp will be activated after adding your business number.</p></div>
-        <form id="contactForm">
-          <label for="senderName">Your name</label><input id="senderName" name="name" required placeholder="Enter your name">
-          <label for="senderEmail">Your email</label><input id="senderEmail" name="email" type="email" required placeholder="you@example.com">
-          <label for="message">Message</label><textarea id="message" name="message" rows="4" required placeholder="Write your message..."></textarea>
-          <button class="button primary" type="submit">Prepare email <span>↗</span></button>
-          <p class="form-note" id="formNote">This opens your email app; it does not send anything automatically.</p>
-        </form>
-      </div>
-    </section>
-  </main>
-  <footer><div class="container footer-inner"><a class="brand" href="#home"><img class="brand-logo" src="logo.svg" alt="Erick Digital Web Service logo"><span>Erick Digital<small>Web Service</small></span></a><p>© <span id="year"></span> Erick Digital Web Service. Built while learning.</p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
-  <script src="script.js"></script>
+        <button class="button primary" type="submit">
+          Prepare email ↗
+        </button>
+
+        <p class="form-note" id="formNote">
+          This opens your email application; it does not send automatically.
+        </p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <a class="brand" href="#home">
+      <img class="brand-logo" src="logo.svg" alt="Erick Digital logo">
+      <span>Erick Digital<small>Web Service</small></span>
+    </a>
+
+    <p>
+      © <span id="year"></span> Erick Digital Web Service.
+      All rights reserved.
+    </p>
+
+    <a href="#home" class="back-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
