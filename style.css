@@ -44,3 +44,53 @@
 .whatsapp-button:hover{background:#12a36f}
 @media(max-width:800px){.pricing-grid{grid-template-columns:1fr 1fr}.gallery-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.pricing-grid,.gallery-grid{grid-template-columns:1fr}.gallery-art{height:190px}.mini-browser,.business-preview{width:72%}}
+
+/* ERICK DIGITAL - FINAL DESIGN POLISH */
+
+.card-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.gallery-card,
+.info-card,
+.price-card {
+  transition: transform .3s ease, border-color .3s ease,
+              box-shadow .3s ease;
+}
+
+.gallery-card:hover,
+.info-card:hover,
+.price-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--blue);
+  box-shadow: 0 15px 35px #0876f922;
+}
+
+.contact-email a {
+  color: var(--cyan);
+  font-weight: 600;
+}
+
+.contact-email a:hover {
+  text-decoration: underline;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+
+@media (max-width: 1000px) {
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+}
